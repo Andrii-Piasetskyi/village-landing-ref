@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@font-face {
+      font-family: "Village Type";
+      src: url("https://www.village.com.ua/gui/VillageType-Black-b151dcbcd6c1fd0000634862cf63cd378916a9c983a46ebe618f126778adbee0.woff2") format("woff2");
+      font-weight: 900;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Source Serif 4";
+      src: url("https://www.village.com.ua/gui/SourceSerif4-Regular.ttf-6b053e98f0838afe81f3e784727be4583a7c13bb42f198dc5202ecffee0aaee0.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+
+    .story {
+      --display: "Village Type", system-ui, sans-serif;
+      --body: "Source Serif 4", Georgia, serif;
+      --ink: #171717;
+      --sand: #f5efd9;
+      --blue: #9cd0d9;
+      --red: #ba2923;
+      --content: 58.75rem;
+      --gutter: clamp(1.25rem, 5vw, 4rem);
+      --section-space: clamp(2.25rem, 6vw, 6rem);
+    }
+
+    .story a:focus-visible {
+      outline: 3px solid #076080;
+      outline-offset: 4px;
+    }
+    .story { color: var(--ink); background: white; font: clamp(1.0625rem, 1.8vw, 1.5rem)/1.42 var(--body); }
+    .story :is(h1,h2,h3) { font-family: var(--display); font-weight: 900; line-height: 1.1; text-wrap: balance; margin: 0; }
+    .story h2 { font-size: clamp(1.7rem, 3.5vw, 2.75rem); }
+    .story h3 { font-size: clamp(1.25rem, 2.25vw, 1.75rem); }
+    .story__wrap { width: min(100% - 2 * var(--gutter), var(--content)); margin-inline: auto; }
+    .story__section { padding-block: var(--section-space); }
+    .story__copy > * + * { margin-top: 1em; }
+    .story__copy :is(ul, ol), .recipe__ingredients ul { padding-inline-start: 1.2em; }
+    .story__copy ul, .recipe__ingredients ul { list-style: disc; }
+    .story__copy a { text-decoration: underline; text-underline-offset: .16em; }
+    .story__copy p, .story__copy li { overflow-wrap: break-word; }
+    .art-panel { position: relative; isolation: isolate; overflow: hidden; }
+    .art-panel__background { position: absolute; inset: 0; z-index: -2; pointer-events: none; }
+    .art-panel__background img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .hero { background: #4f483e; color: white; min-height: clamp(36rem, 58vw, 64rem); }
+    .hero::after, .chapter-banner::after { position: absolute; z-index: -1; inset: 0; content: ""; }
+    .hero::after { background: linear-gradient(180deg, #1b170ec2, #1b170e35 57%, #1b170e70); }
+    .hero__inner { min-height: inherit; padding-block: clamp(2rem, 6vw, 6rem); }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.75rem); max-width: 13.7em; }
+    .hero__badge { display: inline-block; padding: .1em .9em; background: var(--blue); color: #172c30; font: 900 1rem/1.3 var(--display); }
+    .hero__seal { display: inline-block; }
+    .hero__seal img { width: clamp(4rem, 8vw, 8rem); aspect-ratio: 1; object-fit: contain; }
+    .hero__subtitle { max-width: 22ch; font: 900 clamp(1.25rem, 2.5vw, 1.9rem)/1.15 var(--display); }
+    .story__meta { font: .85rem/1.5 system-ui, sans-serif; color: #424242; border-bottom: 1px solid #e6e6e6; }
+    .chapter-banner { color: white; background: #467681; display: grid; place-items: center; text-align: center; padding: 1.5rem var(--gutter); min-height: clamp(11.7rem, 13.45vw, 16.2rem); }
+    .chapter-banner::after { background: #19191675; }
+    .chapter-banner h2 { font-size: clamp(1.8rem, 4.5vw, 3.45rem); text-transform: uppercase; }
+    .chapter-banner--red { background: #a8201b; min-height: clamp(11.7rem, 25vw, 30.7rem); }
+    .portrait { border-bottom: .7rem solid var(--red); }
+    .portrait__figure { align-self: end; margin: 0; }
+    .portrait__figure img { width: 100%; max-height: 41rem; object-fit: contain; object-position: bottom; }
+    .portrait__caption { padding-block: 1rem 2rem; }
+    .portrait__caption strong { display: block; font-family: var(--display); }
+    .story-grid { display: grid; gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+    .mosaic { display: block; width: 100%; max-height: 38rem; object-fit: cover; }
+    .story__photo { display: block; width: 100%; height: auto; }
+    .menu-panel { display: grid; place-items: center; min-height: clamp(28rem, 53vw, 62rem); padding: clamp(3rem, 10vw, 10rem) var(--gutter); background: #334b75; }
+    .paper { max-width: 38rem; padding: clamp(1.25rem, 4vw, 3rem); background: #fffbed; color: #201b16; }
+    .paper ol { list-style: decimal; padding-inline-start: 1.2em; }
+    .paper li + li { margin-top: .7em; }
+    .recipe__ingredients { background: var(--sand); padding: clamp(1.5rem, 5vw, 5rem) var(--gutter); }
+    .recipe__ingredients > * + * { margin-top: 1em; }
+    .recipe__illustration { min-height: 19rem; background: #43634d; }
+    .recipe__steps { list-style: decimal; padding-inline-start: 1.5em; }
+    .recipe__steps > li { break-inside: avoid; }
+    .recipe__steps > li + li { margin-top: 2rem; }
+    .recipe-note { display: grid; place-items: center; min-height: clamp(28rem, 54vw, 64rem); background: #9c4930; padding: clamp(3rem, 8vw, 8rem) var(--gutter); }
+    .closing { display: grid; justify-items: center; align-items: start; gap: 2rem; min-height: clamp(34rem, 49vw, 57rem); padding: clamp(3rem, 7vw, 7rem) var(--gutter); background: #cfc1a9; }
+    .closing__credit { color: white; background: #242321; padding: .6rem 1rem; text-align: center; }
+    @media (min-width: 768px) {
+      .hero::after { background: linear-gradient(90deg, #1b170e91, #1b170e12 76%); }
+      .story-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .portrait .story-grid { align-items: center; }
+      .recipe__steps { columns: 2; column-gap: 3rem; }
+    }
+
