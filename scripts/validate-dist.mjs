@@ -8,6 +8,7 @@ const allowedExtensions = {
   css: new Set(['.css']),
   js: new Set(['.js']),
   images: new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.avif', '.ico']),
+  icons: new Set(['.svg']),
   fonts: new Set(['.woff', '.woff2', '.ttf', '.otf', '.eot', '.svg']),
   documents: new Set([
     '.pdf', '.json', '.txt', '.csv', '.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.avif', '.ico',
