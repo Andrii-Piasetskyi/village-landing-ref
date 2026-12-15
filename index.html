@@ -13,33 +13,48 @@
   </head>
   <body>
     <article class="story" aria-labelledby="story-title">
-      <header>
+      <section class="hero-section" aria-labelledby="story-title">
         <div class="hero art-panel">
           <picture class="art-panel__background" aria-hidden="true">
         <source media="(min-width: 768px)" srcset="https://cdn.village.com.ua/the-village.com.ua/post_image-image/t6U_CsPy9THBYkoVvD-Y3w.jpg">
         <img src="https://cdn.village.com.ua/the-village.com.ua/post_image-image/oa26vz3tJFBH8GBsku1ohg.jpg" alt="" fetchpriority="high">
       </picture>
-          <div class="hero__inner story__wrap flex flex-col items-start justify-between gap-9">
+          <div class="hero__inner story__wrap flex flex-col">
             <div class="space-y-5 md:space-y-8">
               <h1 id="story-title">Чилова Сицилія й «базовий продуктовий гардероб»&#58; як готує та з ким їсть Настя Іванцова</h1>
               <span class="hero__badge">СПЕЦПРОЄКТ</span>
             </div>
-            <div class="space-y-4">
+            <div class="hero__seal-slot">
               <a class="hero__seal" href="https://bit.ly/logo_vlasnogo-importu">
                 <img src="https://cdn.village.com.ua/the-village.com.ua/post_image-image/FihSFpErTq3z7kPhh8_0Xw-original_opt.webp" alt="Власний імпорт «Сільпо»" width="152" height="153">
               </a>
-              <p class="hero__subtitle">Ділимося рецептом справжньої сицилійської піци</p>
             </div>
+            <p class="hero__subtitle">Ділимося рецептом справжньої сицилійської піци</p>
           </div>
         </div>
-        <div class="story__meta">
-          <div class="story__wrap flex flex-wrap items-center gap-x-4 gap-y-2 py-3">
-            <a href="https://www.village.com.ua/users/1179807">Village Special</a>
-            <time datetime="10-29">29 жовтня</time>
-            <a class="font-semibold underline underline-offset-4" href="#recipe">До рецепта ↓</a>
-          </div>
+      </section>
+
+      <div class="story__meta story__wrap">
+        <div class="story__byline">
+          <span>АВТОР • <a href="https://www.village.com.ua/users/1179807">Village Special</a></span>
+          <time datetime="10-29">29 жовтня</time>
+          <a href="#recipe">До рецепта ↓</a>
         </div>
-      </header>
+        <div class="story__share" role="group" aria-label="Поділитися статтею">
+          <a class="story__share-button story__share-button--facebook" href="https://www.facebook.com/sharer/sharer.php" data-share-param="u" target="_blank" rel="noopener noreferrer" aria-label="Поділитись у Facebook">
+            <svg width="24" height="24" viewBox="644 12 24 24" aria-hidden="true">
+              <path d="M668.146 24.0731C668.146 17.4046 662.742 12 656.073 12C649.405 12 644 17.4046 644 24.0731C644 30.1002 648.414 35.0945 654.187 36V27.563H651.121V24.0731H654.187V21.4132C654.187 18.3879 655.988 16.7161 658.747 16.7161C660.068 16.7161 661.449 16.9519 661.449 16.9519V19.923H659.926C658.426 19.923 657.96 20.8544 657.96 21.8094V24.0731H661.308L660.773 27.563H657.96V36C663.732 35.0945 668.146 30.1002 668.146 24.0731Z" fill="#FAFCFE"/>
+            </svg>
+            Поділитись
+          </a>
+          <a class="story__share-button story__share-button--twitter" href="https://twitter.com/intent/tweet" data-share-param="url" target="_blank" rel="noopener noreferrer" aria-label="Твітнути у X">
+            <svg width="24" height="24" viewBox="816 12 24 24" aria-hidden="true">
+              <path d="M834.456 14.3438H837.826L830.456 22.8138L839.126 34.3438H832.336L827.016 27.3438L820.936 34.3438H817.556L825.446 25.2837L817.126 14.3438H824.086L828.886 20.7437L834.466 14.3438H834.456ZM833.266 32.3438H835.136L823.076 16.3438H821.066L833.266 32.3438Z" fill="#FAFCFE"/>
+            </svg>
+            Твітнути
+          </a>
+        </div>
+      </div>
 
       <div class="story__wrap story__section story__copy">
         <p>Для Насті Іванцової, ведучої подкасту «Голодним не слухати», їжа залежить від настрою й обставин. Одного дня вона кілька годин працює з тістом, іншого збирає вечерю зі скумбрії та домашніх заготовок.</p>
