@@ -46,7 +46,7 @@
     .art-panel__background img { display: block; width: 100%; height: 100%; object-fit: cover; }
     .hero-section { display: grid; min-height: 100vh; }
     .hero { display: grid; background: #4f483e; color: white; }
-    .hero::after, .chapter-banner::after { position: absolute; z-index: -1; inset: 0; content: ""; }
+    .hero::after, .chapter-banner:not(.chapter-banner--red)::after { position: absolute; z-index: -1; inset: 0; content: ""; }
     .hero::after { background: linear-gradient(180deg, #1b170ec2, #1b170e35 57%, #1b170e70); }
     .hero__inner { gap: 2.5rem; padding-block: 100px; }
     .hero h1 { font-size: clamp(2rem, 5vw, 3.75rem); max-width: 13.7em; }
@@ -109,9 +109,19 @@
     .story__share-button--twitter { width: 144px; background: #0e0e2c; letter-spacing: .04em; }
     .story__share-button:hover { filter: brightness(.9); }
     .chapter-banner { color: white; background: #467681; display: grid; place-items: center; text-align: center; padding: 1.5rem var(--gutter); min-height: clamp(11.7rem, 13.45vw, 16.2rem); }
-    .chapter-banner::after { background: #19191675; }
+    .chapter-banner:not(.chapter-banner--red)::after { background: #19191675; }
     .chapter-banner h2 { font-size: clamp(1.8rem, 4.5vw, 3.45rem); text-transform: uppercase; }
-    .chapter-banner--red { background: #a8201b; min-height: clamp(11.7rem, 25vw, 30.7rem); }
+    .chapter-banner--red { background: #a8201b; padding: 0; height: 492px; min-height: 0; }
+    .chapter-banner__tiles { display: grid; grid-template-columns: minmax(0, 960fr) minmax(0, 961fr); inset: 0 auto 0 50%; width: max(100%, 1921px); transform: translateX(-50%); }
+    .chapter-banner__tiles img { object-fit: cover; }
+    .chapter-banner--red h2 { grid-area: 1 / 1; padding-inline: var(--gutter); font-size: clamp(1rem, 4.5vw, 3.45rem); }
+    .chapter-banner__mobile { display: none; }
+    @media (width < 768px) {
+      .chapter-banner--red { height: 188px; }
+      .chapter-banner__tiles { display: none; }
+      .chapter-banner__mobile { display: block; object-fit: cover; object-position: center; }
+      .chapter-banner--red h2 { width: 100%; font-size: 20px; line-height: 1; letter-spacing: .02em; }
+    }
     .portrait__separator { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); height: clamp(.7rem, 2.24vw, 2.6875rem); }
     .portrait__separator img { display: block; width: 100%; height: 100%; object-fit: cover; }
     .portrait__figure { align-self: end; margin: 0; }
